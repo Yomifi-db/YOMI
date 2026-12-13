@@ -13,7 +13,7 @@
   ],
   "scripts": {
     "build": "tsc -p .",
-    "test": "node --test test/",
+    "test": "node --test test/*.test.mjs",
     "board": "node dist/cli.js board"
   },
   "engines": {
