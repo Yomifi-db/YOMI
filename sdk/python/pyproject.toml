@@ -1,0 +1,15 @@
+[project]
+name = "yomifi"
+version = "0.1.0"
+description = "Read and size Yomifi story indexes: live levels, candles, depth and the per-leg order plan."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+yomifi = "yomifi.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
