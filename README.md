@@ -15,6 +15,7 @@
 </p>
 
 <p align="center">
+  <a href="https://yomifi.fun">yomifi.fun</a> ·
   <a href="#the-sdks">TypeScript</a> ·
   <a href="#python">Python</a> ·
   <a href="#go">Go</a> ·
@@ -160,7 +161,15 @@ is shown before anything is signed. A pair puts half the margin on each side. Fe
 
 $YOMI is the token of Yomifi. Holding it unlocks **your own story**: two to eight markets of your choice, priced from
 the same base and traded as one ticket like the twelve. The site checks a signed sign in and the wallet's $YOMI on chain
-whenever a story of yours loads; nothing about you is stored.
+whenever a story of yours loads; nothing about you is stored. A story of your own needs 500,000 $YOMI in that wallet.
+
+| | |
+|---|---|
+| **Contract (Solana)** | `9oTrpGqfjFjecEDnSUTZ1RdqZWMi1dmMiEUQFDnGpump` |
+| **Site** | [yomifi.fun](https://yomifi.fun), the same contract on [yomifi.fun/yomi](https://yomifi.fun/yomi) and in the footer |
+| **X** | [@Yomifiperps](https://x.com/Yomifiperps) |
+
+This is the only $YOMI contract. Any other address with the same ticker is not ours.
 
 ## Contributing
 
