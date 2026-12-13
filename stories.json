@@ -1,0 +1,288 @@
+{
+  "base": "2026-11-30T00:00:00.000Z",
+  "base_level": 100,
+  "reset": "every Monday 00:00 UTC, weights back to equal, level carried over",
+  "price": "median of mark, mid and oracle",
+  "stories": [
+    {
+      "key": "agents",
+      "name": "AI agents",
+      "line": "Agents that trade, the networks that pay them",
+      "legs": [
+        {
+          "symbol": "VIRTUAL",
+          "name": "Virtuals Protocol"
+        },
+        {
+          "symbol": "TAO",
+          "name": "Bittensor"
+        },
+        {
+          "symbol": "KAITO",
+          "name": "Kaito"
+        },
+        {
+          "symbol": "VVV",
+          "name": "Venice"
+        },
+        {
+          "symbol": "PIPPIN",
+          "name": "Pippin"
+        }
+      ]
+    },
+    {
+      "key": "memes",
+      "name": "Memes",
+      "line": "What the timeline cannot stop posting",
+      "legs": [
+        {
+          "symbol": "FARTCOIN",
+          "name": "Fartcoin"
+        },
+        {
+          "symbol": "kBONK",
+          "name": "Bonk, per 1,000"
+        },
+        {
+          "symbol": "PENGU",
+          "name": "Pudgy Penguins"
+        },
+        {
+          "symbol": "kPEPE",
+          "name": "Pepe, per 1,000"
+        },
+        {
+          "symbol": "WIF",
+          "name": "dogwifhat"
+        },
+        {
+          "symbol": "USELESS",
+          "name": "Useless Coin"
+        },
+        {
+          "symbol": "DOGE",
+          "name": "Dogecoin"
+        }
+      ]
+    },
+    {
+      "key": "solana",
+      "name": "Solana",
+      "line": "The chain, its exchange, its launchpad",
+      "legs": [
+        {
+          "symbol": "SOL",
+          "name": "Solana"
+        },
+        {
+          "symbol": "JUP",
+          "name": "Jupiter"
+        },
+        {
+          "symbol": "PUMP",
+          "name": "Pump"
+        },
+        {
+          "symbol": "2Z",
+          "name": "DoubleZero"
+        }
+      ]
+    },
+    {
+      "key": "chips",
+      "name": "AI chips",
+      "line": "The makers of compute and memory",
+      "legs": [
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA"
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron"
+        },
+        {
+          "symbol": "SKHYNIX",
+          "name": "SK hynix"
+        },
+        {
+          "symbol": "SAMSUNG",
+          "name": "Samsung Electronics"
+        },
+        {
+          "symbol": "SNDK",
+          "name": "Sandisk"
+        }
+      ]
+    },
+    {
+      "key": "perpdex",
+      "name": "Perp DEXs",
+      "line": "The venues that sell leverage",
+      "legs": [
+        {
+          "symbol": "HYPE",
+          "name": "Hyperliquid"
+        },
+        {
+          "symbol": "ASTER",
+          "name": "Aster"
+        },
+        {
+          "symbol": "LIT",
+          "name": "Lighter"
+        }
+      ]
+    },
+    {
+      "key": "majors",
+      "name": "Majors",
+      "line": "Bitcoin, Ether and Solana",
+      "legs": [
+        {
+          "symbol": "BTC",
+          "name": "Bitcoin"
+        },
+        {
+          "symbol": "ETH",
+          "name": "Ether"
+        },
+        {
+          "symbol": "SOL",
+          "name": "Solana"
+        }
+      ]
+    },
+    {
+      "key": "metals",
+      "name": "Hard money",
+      "line": "Gold, silver and platinum",
+      "legs": [
+        {
+          "symbol": "XAU",
+          "name": "Gold"
+        },
+        {
+          "symbol": "XAG",
+          "name": "Silver"
+        },
+        {
+          "symbol": "PLATINUM",
+          "name": "Platinum"
+        },
+        {
+          "symbol": "PAXG",
+          "name": "Pax Gold"
+        }
+      ]
+    },
+    {
+      "key": "bigtech",
+      "name": "Big tech",
+      "line": "The giants that set the Nasdaq",
+      "legs": [
+        {
+          "symbol": "NVDA",
+          "name": "NVIDIA"
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "Alphabet"
+        },
+        {
+          "symbol": "META",
+          "name": "Meta"
+        },
+        {
+          "symbol": "TSLA",
+          "name": "Tesla"
+        },
+        {
+          "symbol": "PLTR",
+          "name": "Palantir"
+        }
+      ]
+    },
+    {
+      "key": "cryptostocks",
+      "name": "Crypto stocks",
+      "line": "Wall Street names that trade like coins",
+      "legs": [
+        {
+          "symbol": "HOOD",
+          "name": "Robinhood"
+        },
+        {
+          "symbol": "MSTR",
+          "name": "Strategy"
+        },
+        {
+          "symbol": "CRCL",
+          "name": "Circle"
+        }
+      ]
+    },
+    {
+      "key": "energy",
+      "name": "Power",
+      "line": "Oil, gas, uranium and copper",
+      "legs": [
+        {
+          "symbol": "CL",
+          "name": "Crude oil"
+        },
+        {
+          "symbol": "NATGAS",
+          "name": "Natural gas"
+        },
+        {
+          "symbol": "URNM",
+          "name": "Uranium miners"
+        },
+        {
+          "symbol": "COPPER",
+          "name": "Copper"
+        }
+      ]
+    },
+    {
+      "key": "privacy",
+      "name": "Privacy",
+      "line": "Coins that keep the ledger quiet",
+      "legs": [
+        {
+          "symbol": "ZEC",
+          "name": "Zcash"
+        },
+        {
+          "symbol": "XMR",
+          "name": "Monero"
+        }
+      ]
+    },
+    {
+      "key": "layerones",
+      "name": "New chains",
+      "line": "The layer ones racing Solana",
+      "legs": [
+        {
+          "symbol": "SUI",
+          "name": "Sui"
+        },
+        {
+          "symbol": "NEAR",
+          "name": "Near"
+        },
+        {
+          "symbol": "AVAX",
+          "name": "Avalanche"
+        },
+        {
+          "symbol": "MON",
+          "name": "Monad"
+        }
+      ]
+    }
+  ]
+}
