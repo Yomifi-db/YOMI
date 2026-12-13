@@ -1,0 +1,3 @@
+- [ ] The change is in every SDK it touches (TypeScript, Python, Go, Rust)
+- [ ] Tests added or updated, and they pass locally
+- [ ] Docs updated if the maths or the API changed
