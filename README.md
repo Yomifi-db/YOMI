@@ -5,6 +5,16 @@
 <p align="center"><b>A narrative index terminal on Solana.</b><br>Twelve market stories, each a basket of perps, priced as one index and traded as one position.</p>
 
 <p align="center">
+  <a href="https://github.com/Yomifi-db/YOMI/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/Yomifi-db/YOMI/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-56f317"></a>
+  <a href="LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/license-MIT-e70220"></a>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-SDK-3178c6?logo=typescript&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-SDK-3776ab?logo=python&logoColor=white">
+  <img alt="Go" src="https://img.shields.io/badge/Go-SDK-00add8?logo=go&logoColor=white">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-SDK-b7410e?logo=rust&logoColor=white">
+</p>
+
+<p align="center">
   <a href="#the-sdks">TypeScript</a> ·
   <a href="#python">Python</a> ·
   <a href="#go">Go</a> ·
@@ -128,7 +138,8 @@ curl -s "https://yomifi.fun/api/stories?op=depth&key=memes" | jq '.long'
 curl -s https://yomifi.fun/api/read | jq -r .text
 ```
 
-More in [examples/curl.sh](examples/curl.sh) and the full reference in [docs/api.md](docs/api.md).
+More in [examples/](examples): a curl tour, every level rebuilt by hand in Python, a pair plan in TypeScript and a
+board watcher in Go. The full reference is in [docs/api.md](docs/api.md).
 
 ## The ticket, in numbers
 
@@ -150,6 +161,11 @@ is shown before anything is signed. A pair puts half the margin on each side. Fe
 $YOMI is the token of Yomifi. Holding it unlocks **your own story**: two to eight markets of your choice, priced from
 the same base and traded as one ticket like the twelve. The site checks a signed sign in and the wallet's $YOMI on chain
 whenever a story of yours loads; nothing about you is stored.
+
+## Contributing
+
+Issues and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md), and for anything that could touch a
+user's funds, [SECURITY.md](SECURITY.md). Every release is listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
