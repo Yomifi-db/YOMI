@@ -23,5 +23,19 @@
   "devDependencies": {
     "@types/node": "^22.10.2",
     "typescript": "^5.6.3"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yomifi-db/YOMI.git",
+    "directory": "sdk/typescript"
+  },
+  "homepage": "https://github.com/Yomifi-db/YOMI#readme",
+  "bugs": "https://github.com/Yomifi-db/YOMI/issues",
+  "keywords": [
+    "solana",
+    "perps",
+    "index",
+    "narrative",
+    "yomifi"
+  ]
 }

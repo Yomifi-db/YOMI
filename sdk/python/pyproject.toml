@@ -6,6 +6,11 @@ readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 dependencies = []
+keywords = ["solana", "perps", "index", "narrative", "yomifi"]
+
+[project.urls]
+Repository = "https://github.com/Yomifi-db/YOMI"
+Issues = "https://github.com/Yomifi-db/YOMI/issues"
 
 [project.scripts]
 yomifi = "yomifi.cli:main"
